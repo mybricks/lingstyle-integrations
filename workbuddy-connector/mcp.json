@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "lingstyle-service": {
+      "command": "node",
+      "args": [
+        "./dist/server.mjs"
+      ],
+      "cwd": "./",
+      "runtime": {
+        "type": "node",
+        "version": ">=22.12.0"
+      },
+      "timeout": 30000
+    }
+  }
+}

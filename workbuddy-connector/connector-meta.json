@@ -1,0 +1,22 @@
+{
+  "name": "Lingstyle",
+  "name_zh": "Lingstyle",
+  "name_en": "Lingstyle",
+  "description": "使用 Lingstyle 设计器创建和修改高保真原型、设计稿与小程序项目",
+  "description_zh": "使用 Lingstyle 设计器创建和修改高保真原型、设计稿与小程序项目",
+  "description_en": "Create and edit high-fidelity prototypes, design drafts and mini-program projects with the Lingstyle designer",
+  "source": "lingstyle",
+  "type": "mcp",
+  "version": "0.0.21",
+  "minWorkbuddyVersion": "5.0.0",
+  "examples_zh": [
+    "帮我用 Lingstyle 创建一个电商首页的高保真原型",
+    "打开我的 Lingstyle 项目，把首页主色调改成蓝色并保存",
+    "检查当前 Lingstyle 项目的编译问题并修复"
+  ],
+  "examples_en": [
+    "Create a high-fidelity e-commerce homepage prototype with Lingstyle",
+    "Open my Lingstyle project, change the homepage primary color to blue and save",
+    "Check the current Lingstyle project for build issues and fix them"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "lingstyle",
+  "version": "0.0.21",
+  "description": "Open Lingstyle Service projects in a Codex MCP App.",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Lingstyle",
+    "shortDescription": "Open Lingstyle projects",
+    "developerName": "Lingstyle",
+    "category": "Design",
+    "composerIcon": "https://lingstyle.streamlake.com/home/logo.svg"
+  },
+  "skills": "./dist/skills/"
+}
