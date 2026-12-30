@@ -19,10 +19,6 @@
 
 Codex 插件的 marketplace 清单位于仓库的 `.agents/plugins/`；通用 Agent Skill 位于 `skills/lingstyle/`。
 
-## 平台地址配置
-
-项目根目录的 `.env` 文件统一配置 `LINGSTYLE_PLATFORM_URL`。构建时地址会写入 Skill 和插件，运行时无需配置环境变量；缺少配置时构建会失败。
-
 ## 版本与更新
 在安装的 Skill 目录中，运行 `node scripts/upgrade.mjs` 检查更新，如需更新根据返回的指引进行更新。
 
