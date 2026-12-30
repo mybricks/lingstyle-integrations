@@ -16,8 +16,6 @@
 | Codex CLI | 在 Codex CLI 中使用 | [安装 Codex Skill](codex-skills/INSTALL.md)（已废弃，请安装上方的codex-plugin） |
 | Cursor | 在 Cursor 中使用 | 安装 [通用 Skill](common-skills/INSTALL.md) |
 
-Codex 插件的 marketplace 清单位于 GitHub 仓库的 `.agents/plugins/`。
-
 ## 版本与更新
 在安装的 Skill 目录中，运行 `node scripts/upgrade.mjs` 检查更新，如需更新根据返回的指引进行更新。
 
