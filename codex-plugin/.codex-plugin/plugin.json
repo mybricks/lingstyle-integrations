@@ -1,6 +1,6 @@
 {
   "name": "lingstyle",
-  "version": "0.0.21",
+  "version": "0.0.22",
   "description": "Open Lingstyle Service projects in a Codex MCP App.",
   "mcpServers": "./.mcp.json",
   "hooks": "./hooks/hooks.json",

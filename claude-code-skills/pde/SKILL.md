@@ -2,7 +2,7 @@
 name: lingstyle
 description: 使用 Lingstyle 生成高保真原型、设计稿，交付生产级代码。可以通过强大的可视化编辑能力协助完成生产级项目开发。仅在用户提及使用 Lingstyle 时激活。
 metadata:
-  version: "0.0.21"
+  version: "0.0.22"
 ---
 
 # 使用 Lingstyle 开发

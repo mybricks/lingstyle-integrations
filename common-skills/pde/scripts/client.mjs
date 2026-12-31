@@ -4046,6 +4046,7 @@ async function startConnector({ metaUrl = new URL("./meta.json", import.meta.url
     const active = socket;
     const registeredTools = tools;
     const info = await request({ type: "system" });
+    if (typeof info === "string") return info;
     const catalogTools = Array.isArray(info?.tools) ? info.tools.filter((tool) => typeof tool?.name === "string") : registeredTools;
     if (socket === active) tools = catalogTools;
     const catalog = catalogTools.map((tool) => [

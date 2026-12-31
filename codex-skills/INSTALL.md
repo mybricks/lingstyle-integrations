@@ -1,6 +1,6 @@
 # 在 Codex 中安装
 
-版本：0.0.21
+版本：0.0.22
 
 ## Lingstyle Skill
 
